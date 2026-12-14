@@ -114,6 +114,6 @@ Giờ tính từ lúc bắt đầu buổi. Giảng viên có thể xê dịch t�
 
 <!-- Viết ở Trạm 5, sau khi đã tô màu dashboard. Mỗi dòng một câu, có số. -->
 
-- Đèn bật trước: <!-- Điền: id và tên chỉ số, đang bao nhiêu, màu gì (XANH / VÀNG / ĐỎ / XÁM) -->
-- Luật chạy đầu tiên: <!-- Điền: "Luật N", vì số nào trong Khối 2 vượt ngưỡng nào -->
-- Tôi sẽ KHÔNG: <!-- Điền: việc bạn sẽ không làm dù đèn đỏ (vế KHÔNG THÌ của luật đó) -->
+- Đèn bật trước: L2 · Mức rơi từ D30 tới D60, đang ĐỎ: đợt khách mới nhất đã mất thêm 35% chỉ từ tuần 4 tới tuần 6, trong khi mốc đỏ là 16,9%.
+- Luật chạy đầu tiên: Luật 2, vì nhóm 10% dùng nặng tốn 85.000đ tiền AI mỗi người mỗi tháng, vượt mốc đỏ 75.000đ; ta dừng bán gói không giới hạn cho người mới và đặt trần chi phí.
+- Tôi sẽ KHÔNG: tăng giá cho 90% người dùng bình thường hay hạ chất lượng biên bản của họ để bù cho 10% dùng nặng.
