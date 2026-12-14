@@ -26,9 +26,9 @@ Sáu dòng đầu là bộ chỉ số B2C trong deck Day 27; các dòng sau là 
 | Chỉ số | Trạng thái | Số nằm ở đâu / cần gì để đo |
 |---|---|---|
 | Sau 30 ngày, tỷ lệ người ở lại đã ngừng rơi chưa (★ đèn bật trước) | Chưa đo được, làm được trong 2 tuần | Truy vấn bảng cuộc họp theo tháng đăng ký; chỉ tính được cho đợt đã đủ 60 ngày |
-| % người mới làm được một việc có ích ngay ngày đầu | Chưa đo được, làm được trong 2 tuần | Gắn sự kiện 'ghi xong cuộc họp ≥ 10 phút' và 'mở biên bản' theo tài khoản |
+| % người mới làm được một việc có ích ngay ngày đầu | Đo được hôm nay | Khối 2: 4.080 ÷ 12.000 = 34% ghi xong một biên bản trong ngày đầu (cập nhật sau khi mở Khối 2). Bản 7 ngày của L1 thì chưa đo được, cần gắn sự kiện 'ghi xong cuộc họp ≥ 10 phút' và 'mở biên bản' |
 | Tiền AI của nhóm dùng nặng ÷ doanh thu mỗi người | Đo được hôm nay | Khối 1: 85.000 ÷ 99.000 ≈ 0,86; nguồn gốc là log gọi mô hình theo tài khoản |
-| % người dùng thử chuyển sang trả tiền | Đo được hôm nay | Keeply không có dùng thử, chỉ có gói miễn phí; đo thay bằng lượt cài có thanh toán trong 35 ngày, ghép bảng lượt cài với cổng thanh toán |
+| % người dùng thử chuyển sang trả tiền | Đo được hôm nay | Khối 2 ghi "Dùng thử → trả tiền" 5,1%, đúng bằng 610 ÷ 12.000 đăng ký, nên "dùng thử" ở đây là người dùng gói miễn phí. O2 đo bằng lượt cài có thanh toán trong 35 ngày, ghép bảng lượt cài với cổng thanh toán |
 | Sau 12 tháng còn bao nhiêu người trả tiền | Chưa biết cách đo | Phải chờ đợt đầu đủ 12 tháng, không có cách rút ngắn; tạm lái bằng rời bỏ hằng tháng |
 | LTV/CAC · thời gian hoàn vốn | Đo được hôm nay | Hoàn vốn từ Khối 1: 420.000 ÷ (99.000 − 28.000) ≈ 5,9 tháng; LTV/CAC cần thêm rời bỏ của tháng vừa đóng |
 | Tỷ lệ rời bỏ hằng tháng | Đo được hôm nay | Cổng thanh toán: gói hiệu lực đầu tháng và cuối tháng |
